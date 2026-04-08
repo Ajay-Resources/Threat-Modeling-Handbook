@@ -1,0 +1,21 @@
+{
+  "name": "Threat Modeling Handbook",
+  "repository": "Ajay-Resources",
+  "organization": "Ajay-Resources",
+  "category": "security",
+  "type": "knowledge-handbook",
+  "description": "Security principles, secure coding, and threat defense",
+  "tags": [
+    "handbook",
+    "standards",
+    "principles",
+    "security",
+    "ajay-resources"
+  ],
+  "version": "1.0.0",
+  "created": "2026-04-08",
+  "updated": "2026-04-08",
+  "license": "MIT",
+  "author": "Ajay Prajapat",
+  "status": "active"
+}
